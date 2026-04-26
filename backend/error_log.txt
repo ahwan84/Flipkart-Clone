@@ -1,0 +1,103 @@
+2026-04-26T10:52:30.442Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:33.124Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:33.266Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:33.739Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:33.909Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:34.082Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:34.254Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:34.865Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:34.994Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:44.712Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:45.389Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:45.604Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:45.866Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:55.350Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:52:55.545Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T10:53:07.071Z
+TypeError: next is not a function
+    at model.<anonymous> (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\models\User.js:54:12)
+    at Kareem.execPre (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\kareem\index.js:59:39)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+2026-04-26T15:46:13.154Z [Profile Update Error]
+VersionError: No matching document found for id "69ed35266e0c094979034ff8" version 22 modifiedPaths "addresses"
+    at generateVersionError (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\mongoose\lib\model.js:590:10)
+    at model.save (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\node_modules\mongoose\lib\model.js:652:30)
+    at updateUserProfile (C:\Users\sarka\OneDrive\Desktop\Flipkart\backend\src\controllers\userController.js:206:38)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
